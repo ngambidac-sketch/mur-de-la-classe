@@ -136,7 +136,7 @@ la réutilisation et la modification du code.
 
 Développé avec ❤️ pour mettre en valeur les villes du Cameroun. 🇨🇲
 
-
+NGAMBIDA CEDRIC ET BITOUMOU MENDOMO FRED-YVAN
 
 
 J'ai supprimer le fichier style.css 
